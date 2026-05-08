@@ -1,0 +1,129 @@
+/* widgets.scss */
+
+.widgets {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.widget {
+    width: 100%;
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 1px solid #ececec;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .left {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #888;
+        }
+
+        .counter {
+            font-size: 38px;
+            font-weight: bold;
+            color: #111;
+        }
+
+        .link {
+            font-size: 14px;
+            color: #666;
+            border-bottom: 1px solid #aaa;
+            width: fit-content;
+
+            &:hover {
+                color: #7451f8;
+                border-color: #7451f8;
+            }
+        }
+    }
+
+    .right {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    
+
+        .percentage {
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+            font-weight: 600;
+
+            &.positive {
+                color: green;
+            }
+
+            &.negative {
+                color: orange;
+            }
+        }
+
+        .icon {
+            font-size: 42px;
+            padding: 14px;
+            border-radius: 14px;
+        }
+
+        .users {
+            color: #7451f8;
+            background: rgba(116, 81, 248, 0.15);
+        }
+
+        .orders {
+            color: orange;
+            background: rgba(255, 165, 0, 0.15);
+        }
+
+        .earnings {
+            color: green;
+            background: rgba(0, 128, 0, 0.15);
+        }
+
+        .balance {
+            color: deeppink;
+            background: rgba(255, 20, 147, 0.15);
+        }
+    }
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+    .widgets {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .widgets {
+        grid-template-columns: 1fr;
+    }
+}
