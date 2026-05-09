@@ -15,6 +15,7 @@
     "@mui/icons-material": "^9.0.0",
     "@mui/material": "^9.0.0",
     "react": "^19.2.5",
+    "react-circular-progressbar": "^2.2.0",
     "react-dom": "^19.2.5",
     "react-router-dom": "^7.14.2",
     "sass": "^1.99.0"
