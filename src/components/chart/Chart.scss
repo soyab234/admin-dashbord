@@ -1,3 +1,13 @@
-.chart{
-    flex: 70%
+.chart {
+    flex: 70%;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: white;
+}
+.chart .title {
+    font-size: 16px;
+    font-weight: 500;
+    color: gray;
 }
