@@ -1,0 +1,66 @@
+/* dataTable.scss */
+
+.datatable {
+    height: 600px;
+    padding: 20px;
+
+    .datagrid {
+        border: none;
+    }
+
+    .cellWithImg {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .cellImg {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    }
+
+    .cellWithStatus {
+        padding: 5px 10px;
+        border-radius: 5px;
+        font-size: 13px;
+        font-weight: 500;
+        width: fit-content;
+
+        &.active {
+            background-color: rgba(0, 128, 0, 0.1);
+            color: green;
+        }
+
+        &.pending {
+            background-color: rgba(255, 166, 0, 0.1);
+            color: goldenrod;
+        }
+
+        &.passive {
+            background-color: rgba(255, 0, 0, 0.1);
+            color: crimson;
+        }
+    }
+
+    .cellAction {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .viewButton {
+            padding: 4px 10px;
+            border-radius: 5px;
+            color: darkblue;
+            cursor: pointer;
+        }
+
+        .deleteButton {
+            padding: 4px 10px;
+            border-radius: 5px;
+            color: crimson;
+            cursor: pointer;
+        }
+    }
+}
