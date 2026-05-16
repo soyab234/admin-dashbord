@@ -2,6 +2,7 @@
 
 import "./dataTable.scss";
 import { DataGrid } from "@mui/x-data-grid";
+import { Link } from "react-router-dom";
 
 const columns = [
     {
@@ -17,11 +18,7 @@ const columns = [
         renderCell: (params) => {
             return (
                 <div className="cellWithImg">
-                    <img
-                        className="cellImg"
-                        src={params.row.img}
-                        alt=""
-                    />
+                    <img className="cellImg" src={params.row.img} alt="" />
                     {params.row.username}
                 </div>
             );
@@ -60,7 +57,9 @@ const columns = [
         renderCell: () => {
             return (
                 <div className="cellAction">
-                    <div className="viewButton">View</div>
+                    <Link to="/users/test" style={{ textDecoration: "none" }}>
+                        <div className="viewButton">View</div>
+                    </Link>
                     <div className="deleteButton">Delete</div>
                 </div>
             );
@@ -106,6 +105,11 @@ const rows = [
 export const DataTable = () => {
     return (
         <div className="datatable">
+            <div className="datatableTitle"> Add new user
+                <Link to="/users/new" className="link">
+                    <button>Add New</button>
+                </Link>
+            </div>
             <DataGrid
                 className="datagrid"
                 rows={rows}
