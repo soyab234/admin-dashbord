@@ -1,0 +1,92 @@
+.new {
+    display: flex;
+    width: 100%;
+
+    .newContainer {
+        flex: 6;
+
+        .top,
+        .bottom {
+            padding: 20px;
+            margin: 20px;
+            border-radius: 12px;
+            background-color: white;
+            box-shadow: 2px 4px 10px rgba(201, 201, 201, 0.47);
+        }
+
+        .top {
+            h1 {
+                color: gray;
+                font-size: 20px;
+                font-weight: 500;
+            }
+        }
+
+        .bottom {
+            display: flex;
+            gap: 40px;
+
+            .left {
+                flex: 1;
+                text-align: center;
+
+                img {
+                    width: 120px;
+                    height: 120px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                }
+            }
+
+            .right {
+                flex: 2;
+
+                form {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 30px;
+                    justify-content: space-between;
+
+                    .formInput {
+                        width: 40%;
+
+                        label {
+                            display: block;
+                            margin-bottom: 10px;
+                            color: gray;
+                            font-size: 14px;
+                        }
+
+                        input {
+                            width: 100%;
+                            padding: 8px;
+                            border: none;
+                            border-bottom: 1px solid lightgray;
+                            outline: none;
+
+                            &::placeholder {
+                                color: #b0b0b0;
+                            }
+                        }
+                    }
+
+                    button {
+                        width: 150px;
+                        padding: 10px;
+                        border: none;
+                        background-color: teal;
+                        color: white;
+                        font-weight: bold;
+                        cursor: pointer;
+                        border-radius: 6px;
+                        margin-top: 10px;
+
+                        &:hover {
+                            opacity: 0.9;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

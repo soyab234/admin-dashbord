@@ -95,7 +95,6 @@ export const Single = () => {
 
                     {/* BOTTOM SECTION */}
                     <div className="bottom">
-
                         <Table />
                     </div>
                 </div>
